@@ -1,0 +1,92 @@
+  </style>
+</head>
+<body>
+ 
+<nav>
+  <a href="#" class="logo">Votre Nom ✦</a>
+  <ul>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+ 
+<section id="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="badge">✦ Disponible pour des projets</div>
+  <p class="tag">Bonjour, je suis</p>
+  <h1><em>Votre Prénom</em></h1>
+  <p class="hero-sub">Designer · Développeur · Créatif<br>Je crée des expériences numériques soignées.</p>
+  <div class="btns">
+    <a href="#projects" class="btn btn-p">Mes projets</a>
+    <a href="#contact" class="btn btn-o">Me contacter</a>
+  </div>
+</section>
+ 
+<section id="about">
+  <div class="about-grid">
+    <div class="avatar reveal">🌸</div>
+    <div class="reveal">
+      <p class="tag">À propos</p>
+      <h2>Qui suis-<em>je</em> ?</h2>
+      <p>Remplacez ce texte par votre présentation. Parlez de votre parcours, vos passions et ce qui vous rend unique.</p>
+      <div class="pills">
+        <span class="pill">HTML / CSS</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">Figma</span>
+        <span class="pill">React</span>
+        <span class="pill">Votre compétence</span>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="projects">
+  <p class="tag reveal">Mes réalisations</p>
+  <h2 class="reveal">Projets <em>sélectionnés</em></h2>
+  <div class="cards">
+    <div class="card reveal">
+      <span class="card-emoji">🎨</span>
+      <div class="card-tags"><span class="card-tag">Design</span><span class="card-tag">Web</span></div>
+      <h3>Nom du projet 1</h3>
+      <p>Décrivez votre projet en quelques mots — ce que c'est et ce que vous avez fait.</p>
+      <a href="#">Voir le projet →</a>
+    </div>
+    <div class="card reveal">
+      <span class="card-emoji">💻</span>
+      <div class="card-tags"><span class="card-tag">Dev</span><span class="card-tag">App</span></div>
+      <h3>Nom du projet 2</h3>
+      <p>Décrivez votre projet en quelques mots — ce que c'est et ce que vous avez fait.</p>
+      <a href="#">Voir le projet →</a>
+    </div>
+    <div class="card reveal">
+      <span class="card-emoji">📸</span>
+      <div class="card-tags"><span class="card-tag">Créatif</span></div>
+      <h3>Nom du projet 3</h3>
+      <p>Décrivez votre projet en quelques mots — ce que c'est et ce que vous avez fait.</p>
+      <a href="#">Voir le projet →</a>
+    </div>
+  </div>
+</section>
+ 
+<section id="contact">
+  <div class="contact-inner">
+    <p class="tag">Contact</p>
+    <h2><em>Me contacter</em></h2>
+    <p>Une idée ou une opportunité ? N'hésitez pas à m'écrire !</p>
+    <div class="links">
+      <a href="mailto:vous@email.com" class="link">✉ vous@email.com</a>
+      <a href="https://linkedin.com/in/votre-profil" target="_blank" class="link">in LinkedIn</a>
+    </div>
+  </div>
+</section>
+ 
+<footer>Fait avec <span>♥</span> par <span>Votre Nom</span> · 2026</footer>
+ 
+<script>
+  const obs = new IntersectionObserver(e => e.forEach(i => { if(i.isIntersecting) i.target.classList.add('on'); }), {threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
